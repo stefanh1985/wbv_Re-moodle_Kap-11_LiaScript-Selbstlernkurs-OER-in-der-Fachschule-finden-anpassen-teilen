@@ -108,7 +108,7 @@ Bevor Sie in den Kurs einsteigen, nehmen Sie sich fünf Minuten Zeit für eine e
 
 ## Modul 1: Was ist OER?
 
-![Illustration Modul 1: Eine Erzieherin sitzt am Laptop und vergleicht zwei Arbeitsblätter, eines mit einem geschlossenen Schloss-Symbol, eines mit einem geöffneten Schloss-Symbol und fünf kleinen Pfeil-Icons darüber. Flat-Design Comic-Stil, klare Linien, helle und kontrastreiche Farben.](modul1_flat.png "Modul 1, zwei Arbeitsblätter im Vergleich, eines davon offen lizenziert")
+![Illustration Modul 1: Eine Erzieherin sitzt am Laptop und vergleicht zwei Arbeitsblätter, eines mit einem geschlossenen Schloss-Symbol, eines mit einem geöffneten Schloss-Symbol und fünf kleinen Pfeil-Icons darüber. Flat-Design Comic-Stil, klare Linien, helle und kontrastreiche Farben.](Modul1.png "Modul 1, zwei Arbeitsblätter im Vergleich, eines davon offen lizenziert")
 
 ### 1.1 Begriffsbestimmung und das 5R-Modell
 
@@ -224,7 +224,7 @@ Kapstadt 2007/08 -> Paris 2012 -> Ljubljana 2017 -> UNESCO-Empfehlung 2019 -> Du
 
 ## Modul 2: CC-Lizenzen als Baukasten
 
-![Illustration Modul 2: Ein Lehrer baut an einem Schreibtisch aus vier farbigen Bausteinen, beschriftet mit BY, NC, ND und SA, unterschiedliche Türme zusammen. Warmherziger Comic-Stil, weiche Konturen, warmes Gelb- und Orangeton-Farbschema.](modul2_warm.png "Modul 2, vier Lizenzbausteine werden zu Lizenztürmen kombiniert")
+![Illustration Modul 2: Ein Lehrer baut an einem Schreibtisch aus vier farbigen Bausteinen, beschriftet mit BY, NC, ND und SA, unterschiedliche Türme zusammen. Warmherziger Comic-Stil, weiche Konturen, warmes Gelb- und Orangeton-Farbschema.](Modul2.png "Modul 2, vier Lizenzbausteine werden zu Lizenztürmen kombiniert")
 
 ### 2.1 Die vier Lizenzmodule
 
@@ -326,7 +326,7 @@ Das Modul ND untersagt jede Bearbeitung des Werks, auch kleinere Eingriffe wie e
 
 ## Modul 3: Suchen in der deutschen OER-Landschaft
 
-![Illustration Modul 3: Ein Studierender sitzt vor einem großen Bildschirm, auf dem fünf kleine Suchfenster mit unterschiedlichen Symbolen für Schule, Hochschule und Kindertagesstätte nebeneinander angeordnet sind. Flat-Design Comic-Stil, klare Linien, helle und kontrastreiche Farben.](modul3_flat.png "Modul 3, fünf OER-Sammelstellen im Vergleich")
+![Illustration Modul 3: Ein Studierender sitzt vor einem großen Bildschirm, auf dem fünf kleine Suchfenster mit unterschiedlichen Symbolen für Schule, Hochschule und Kindertagesstätte nebeneinander angeordnet sind. Flat-Design Comic-Stil, klare Linien, helle und kontrastreiche Farben.](Modul3.png "Modul 3, fünf OER-Sammelstellen im Vergleich")
 
 ### 3.1 Zentrale Sammelstellen im Überblick
 
@@ -407,7 +407,7 @@ Eine systematische Recherche beginnt mit der Wahl der passenden Sammelstelle fü
 
 ## Modul 4: Remixen und die TULLU-Regel
 
-![Illustration Modul 4: Eine Referendarin setzt an einem Basteltisch mehrere bunte Papierschnipsel zu einem neuen Bild zusammen und klebt darunter ein kleines Schildchen mit fünf Feldern. Warmherziger Comic-Stil, weiche Konturen, grün und türkis gehaltenes Farbschema.](modul4_warm.png "Modul 4, ein Remix mit vollständigem Lizenzschild")
+![Illustration Modul 4: Eine Referendarin setzt an einem Basteltisch mehrere bunte Papierschnipsel zu einem neuen Bild zusammen und klebt darunter ein kleines Schildchen mit fünf Feldern. Warmherziger Comic-Stil, weiche Konturen, grün und türkis gehaltenes Farbschema.](Modul4.png "Modul 4, ein Remix mit vollständigem Lizenzschild")
 
 ### 4.1 Sammlung versus Remix
 
@@ -493,7 +493,7 @@ Wird ein Material verändert, muss diese Veränderung zusätzlich zur TULLU-Anga
 
 ## Modul 5: Teilen in Moodle
 
-![Illustration Modul 5: Eine Schulleiterin steht vor einem großen Bildschirm mit einer Moodle-Kursoberfläche, auf der ein kleines Lizenzsymbol neben einem hochgeladenen Dokument leuchtet. Flat-Design Comic-Stil, klare Linien, helle und kontrastreiche Farben.](modul5_flat.png "Modul 5, ein korrekt lizenziertes Material in Moodle")
+![Illustration Modul 5: Eine Schulleiterin steht vor einem großen Bildschirm mit einer Moodle-Kursoberfläche, auf der ein kleines Lizenzsymbol neben einem hochgeladenen Dokument leuchtet. Flat-Design Comic-Stil, klare Linien, helle und kontrastreiche Farben.](Modul5.png "Modul 5, ein korrekt lizenziertes Material in Moodle")
 
 ### 5.1 Lizenzmanager und Lizenzeditor
 
@@ -571,7 +571,7 @@ Nicht jedes Material, das in einer Moodle-Instanz unter dem Etikett OER abgelegt
 
 ## Modul 6: Ethik und digitale Teilhabe
 
-![Illustration Modul 6: Eine vielfältige Gruppe von Menschen unterschiedlichen Alters sitzt gemeinsam um einen Tisch mit einem Tablet in der Mitte, von dem fünf kleine Lichtstrahlen zu fünf symbolischen Icons führen, Hardware, Sprache, Erstellen, Lehrkraft und Forschung. Warmherziger Comic-Stil, weiche Konturen, sanftes Blau- und Violett-Farbschema.](modul6_warm.png "Modul 6, das fünfdimensionale Modell digitaler Teilhabe")
+![Illustration Modul 6: Eine vielfältige Gruppe von Menschen unterschiedlichen Alters sitzt gemeinsam um einen Tisch mit einem Tablet in der Mitte, von dem fünf kleine Lichtstrahlen zu fünf symbolischen Icons führen, Hardware, Sprache, Erstellen, Lehrkraft und Forschung. Warmherziger Comic-Stil, weiche Konturen, sanftes Blau- und Violett-Farbschema.](Modul6.png "Modul 6, das fünfdimensionale Modell digitaler Teilhabe")
 
 ### 6.1 Das fünfdimensionale Modell nach Resta und Laferrière
 
@@ -650,7 +650,7 @@ Ein ehrlicher Blick auf OER muss auch deren Grenzen einschließen. Die schiere M
 
 ## Abschluss: Gesamtreflexion und Transfer
 
-![Illustration Abschluss: Eine Gruppe von drei Lehrkräften sitzt an einem runden Tisch und begutachtet gemeinsam ein ausgedrucktes Arbeitsblatt mit einem kleinen Lizenzschild in der Ecke, im Hintergrund geht durch ein Fenster warmes Licht. Warmherziger Comic-Stil, goldenes und warmes Licht.](modul_abschluss.png "Abschluss, kollegiale Begutachtung eines selbst lizenzierten Materials")
+![Illustration Abschluss: Eine Gruppe von drei Lehrkräften sitzt an einem runden Tisch und begutachtet gemeinsam ein ausgedrucktes Arbeitsblatt mit einem kleinen Lizenzschild in der Ecke, im Hintergrund geht durch ein Fenster warmes Licht. Warmherziger Comic-Stil, goldenes und warmes Licht.](Abschluss.png "Abschluss, kollegiale Begutachtung eines selbst lizenzierten Materials")
 
 ### Rückblick auf Ihren Lernweg
 
